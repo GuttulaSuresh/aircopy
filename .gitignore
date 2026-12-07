@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+ui/node_modules/
+*.task
+.DS_Store
+CLAUDE.md
+install-log.txt

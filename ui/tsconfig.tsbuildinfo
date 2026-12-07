@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/CameraPanel.tsx","./src/components/Devices.tsx","./src/components/HandPanel.tsx","./src/components/History.tsx","./src/components/ScreenEdges.tsx","./src/components/Settings.tsx","./src/components/StatCard.tsx","./src/components/Transfers.tsx","./src/lib/api.ts","./src/lib/toasts.ts"],"version":"5.9.3"}
